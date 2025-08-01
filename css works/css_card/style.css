@@ -1,0 +1,23 @@
+
+
+.card{
+
+    border:5px solid black;
+    border-radius: 6px;
+    background-color: blueviolet;
+    width: 500px;
+    height: 300px;
+}
+
+.card-title{
+
+    text-align: center;
+    color: red;
+    text-decoration: underline;
+}
+
+
+.card>p{
+    text-align: center;
+    color: gold;
+}

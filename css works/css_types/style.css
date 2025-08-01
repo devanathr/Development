@@ -1,0 +1,29 @@
+h1{
+    color: brown;
+}
+
+h2{
+    color: blue;
+}
+
+#head
+{
+    color: beige;
+}
+
+#second-head
+{
+    color: seagreen;
+}
+
+.text-sucess{
+    color: blueviolet;
+}
+
+.text-warning{
+    color: red;
+}
+
+.text-profit{
+    color: darkblue;
+}

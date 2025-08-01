@@ -1,0 +1,10 @@
+:root {
+    --bg-purple: #eb34d8;
+    --text-teritary: #eb6734
+}
+
+
+
+.body {
+    background-color: var(--bg-primary);
+}

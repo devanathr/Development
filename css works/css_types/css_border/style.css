@@ -1,0 +1,20 @@
+
+.border-sucess{
+
+border-width: 2px;
+border-style: solid;
+border-color: black;
+border-radius: 10px;
+
+}
+
+.border-danger{
+    border: 2px solid red;
+    border-radius: 10px;
+}
+
+.border-imp{
+    border: 2px solid blue;
+    border-radius: 10px;
+}
+
